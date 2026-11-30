@@ -1,1 +1,14 @@
-{"display_name":"Chronicle Engine","loading_order":90,"requires":[],"optional":[],"dependencies":[],"js":"index.js","css":"style.css","author":"Chronicle Engine project","version":"0.1.0","minimum_client_version":"1.19.0","auto_update":false}
+{
+  "display_name": "Chronicle Engine",
+  "loading_order": 90,
+  "requires": [],
+  "optional": [],
+  "dependencies": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Chronicle Engine project",
+  "version": "0.2.0",
+  "minimum_client_version": "1.19.0",
+  "auto_update": false,
+  "generate_interceptor": "chronicleEngineInterceptor"
+}

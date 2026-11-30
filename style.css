@@ -7,3 +7,9 @@
 #chronicle-engine .ce-person{width:100%;}
 #chronicle-engine .ce-panel>button{align-self:stretch;width:100%;}
 #chronicle-engine input[type=file]{display:none!important;}
+
+#chronicle-engine .ce-person{height:auto!important;min-height:64px!important;flex:0 0 auto!important;justify-content:center;line-height:1.35!important;overflow:visible!important;}
+#chronicle-engine .ce-person small{display:block;white-space:normal;line-height:1.35!important;}
+#chronicle-engine .ce-rule,#chronicle-engine .ce-report{border:1px solid #626672;border-radius:7px;padding:8px;overflow-wrap:anywhere;}
+#chronicle-engine .ce-rule .ce-field{margin:8px 0;}
+#chronicle-engine .ce-report textarea{font-size:14px;min-height:160px;}
