@@ -7,7 +7,7 @@
   "js": "index.js",
   "css": "style.css",
   "author": "Chronicle Engine project",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "minimum_client_version": "1.19.0",
   "auto_update": false,
   "generate_interceptor": "chronicleEngineInterceptor"
